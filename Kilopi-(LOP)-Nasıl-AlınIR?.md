@@ -9,7 +9,8 @@
 
 1
 The first thing to do is to go to Kilopi.net site and enter the Exchange section under the token category.
-![](file:///Users/bilaltekmil/Downloads/Ekran%20Resmi%202023-10-24%2017.36.50.png)
+
+
 2
 There are 2 different swap systems on the site we come across, we need to click on the link that is Harmony Swap.
 
