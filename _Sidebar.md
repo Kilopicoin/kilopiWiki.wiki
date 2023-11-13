@@ -1,4 +1,1 @@
-sidebar
-awdawda
-awdawdaw
-awdawdaw
+[* How to obtain Kilopi (LOP)](https://github.com/Kilopicoin/kilopiWiki/wiki/How-to-obtain-Kilopi-(LOP)-%3F)
