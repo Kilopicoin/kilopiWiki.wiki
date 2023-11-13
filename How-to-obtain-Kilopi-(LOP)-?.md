@@ -18,6 +18,8 @@ There are 2 different swap systems on the site we come across, we need to click 
 Let's click on the Connect Wallet link.
 
 4
+![SwapCountry](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/0dbc916c-a51a-41bf-86c7-9f6e5442a9d8)
+
 
 5
 Select the wallet you want to connect to the system on Defira.
