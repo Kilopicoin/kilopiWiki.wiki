@@ -115,6 +115,19 @@ This application is actually a web3 game. LOP token has been integrated into thi
 
 ## Matcher Social Dapp
 
+This application is a web3 product under development for companies to expand their partnerships and establish agreements.
 
 
+<img width="1439" alt="Ekran Resmi 2023-12-13 21 26 59" src="https://github.com/Kilopicoin/kilopiWiki/assets/150335062/aa1bfcc4-92de-418e-b56c-16eefb634380">
 
+## Developers
+
+The people here are the developers of the kilopi project.
+
+<img width="1440" alt="Ekran Resmi 2023-12-13 21 27 58" src="https://github.com/Kilopicoin/kilopiWiki/assets/150335062/c89d9306-5cd5-4c47-8b51-bb5f76c0491d">
+
+## Burn 
+
+Finally, when you click on the Burn link, you can see the total amount of LOP token and how much of it has been burned.
+
+<img width="1437" alt="Ekran Resmi 2023-12-13 21 28 41" src="https://github.com/Kilopicoin/kilopiWiki/assets/150335062/e574a568-5e7b-45ca-abae-6ae9ad00ba3a">
