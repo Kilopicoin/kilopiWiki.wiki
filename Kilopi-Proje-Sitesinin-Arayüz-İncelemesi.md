@@ -79,6 +79,8 @@ When you click on the Community link, you will access the telegram group of the 
 
 ## S.E.S Analyzer dApp
 
+When you click on the SES Analyzer dApp link, you will see an engineering application. However, the application is currently under development. This application, which aims to find smart solutions, will be the focus of engineers and architects.
+
 
 
 
