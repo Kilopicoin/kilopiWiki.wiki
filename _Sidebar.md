@@ -30,9 +30,9 @@
 <br>
 .
 <br>
-nbsp; [* Masters of Management](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%901)
+[* Masters of Management](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%901)
 <br>
-[* Login](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%902)
+&nbsp; [* Login](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%902)
 <br>
 [* Buildings](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%903)
 <br>
