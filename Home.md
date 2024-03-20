@@ -1,5 +1,8 @@
-Welcome to the kilopiWiki !
+Welcome to the kilopiWiki page on Github!
 
-This wiki is under construction !!!
+Please use the menu on the right to navigate and access the topic you need to reach
 
-Stay tuned !!!
+Please send an email or write in the telegram group if you need to give feedback/advice
+
+Email: info@kilopi.net
+Telegram: https://t.me/tokenkilopi
