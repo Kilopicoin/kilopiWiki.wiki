@@ -1,14 +1,13 @@
 This page consists of almost all media links which the team of the project has attended
 
 
-***
-
-Twitter Space on 17 March 2023
-
+*** 2024 March 17 - Twitter Space - Language: Turkish ***
+<br>
+https://twitter.com/BilalTekmil25/status/1769438575567774199
+<br>
 ![GIvPXf8XIAAJhoQ](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/5cf4d65f-10d3-43e6-8cc9-7c68d1a308e8)
 
-https://twitter.com/BilalTekmil25/status/1769438575567774199
-
+***
 
 *** 2024 March 13 - Youtube Live Stream - Language: Turkish ***
 <br>
