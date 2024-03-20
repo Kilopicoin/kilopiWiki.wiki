@@ -1,6 +1,6 @@
 [* How to obtain Kilopi (LOP)](https://github.com/Kilopicoin/kilopiWiki/wiki/How-to-obtain-Kilopi-(LOP)-%3F)
 <br>
-.
+&nbsp;
 <br>
 [* How to buy Kilopi (LOP) on Nonkyc](https://github.com/Kilopicoin/kilopiWiki/wiki/How-to-Buy-LOP-Token-from-Nonkyc-Exchange%3F)
 <br>
@@ -34,6 +34,6 @@
 <br>
 &nbsp; [* Login](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%902)
 <br>
-[* Buildings](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%903)
+&nbsp; [* Buildings](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%903)
 <br>
-[* Functions](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%904)
+&nbsp; [* Functions](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%904)
