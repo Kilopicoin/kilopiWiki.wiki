@@ -1,3 +1,7 @@
+////////////////// Migration system has been expired
+
+
+
 The migration dapp in the ecosystem menu is a dapp that will be active until the end of 2023. The purpose of this application is to exchange the LOP token on the old contract with the LOP token on the new contract.
 
 1
