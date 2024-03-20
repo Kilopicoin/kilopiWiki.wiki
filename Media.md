@@ -12,6 +12,7 @@ https://twitter.com/BilalTekmil25/status/1769438575567774199
 
 *** 2024 March 13 - Youtube Live Stream - Language: Turkish ***
 <br>
+[https://twitter.com/BilalTekmil25/status/1769438575567774199](https://twitter.com/BilalTekmil25/status/1769438575567774199)
 https://www.youtube.com/live/35GXs69ODho?si=9BaDPMw79iHZ8-FI
 <br>
 ![maxresdefault](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/ff18d996-f5e8-4d65-9c2e-f224a34d7fd2)
