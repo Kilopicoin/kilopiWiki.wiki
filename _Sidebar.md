@@ -19,3 +19,15 @@
 .
 <br>
 [* Kilopi No Doubt (Harmony Chain)](https://github.com/Kilopicoin/kilopiWiki/wiki/Kilopi-No-Doubt-(Harmony-Chain))
+<br>
+.
+<br>
+[* Kilopi Team](https://github.com/Kilopicoin/kilopiWiki/wiki/Kilopi-Team)
+<br>
+.
+<br>
+[* Kilopi LOP Token Tokenomics](https://github.com/Kilopicoin/kilopiWiki/wiki/LOP-Token-Tokenomics)
+<br>
+.
+<br>
+* Masters of Management
