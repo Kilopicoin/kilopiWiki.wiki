@@ -37,3 +37,8 @@
 &nbsp; [* Buildings](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%903)
 <br>
 &nbsp; [* Functions](https://github.com/Kilopicoin/kilopiWiki/wiki/Masters-of-Management-Strategy-Game%E2%80%904)
+<br>
+&nbsp;
+<br>
+[* Media](https://github.com/Kilopicoin/kilopiWiki/wiki/Media)
+
