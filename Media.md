@@ -1,4 +1,4 @@
-This page consists of almost all media links which the team of the project has attended
+This page consists of almost all media links which the team of the project had been attended
 
 ***
 
