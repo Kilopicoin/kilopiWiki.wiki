@@ -2,12 +2,29 @@ This page consists of almost all media links which the team of the project had b
 
 ***
 
+*** 2024 April 03 - Youtube Video - Language: English ***
+<br>
+https://youtu.be/CGBvQ8LB6FU?si=711kZnYczsycP7ff
+<br>
+![maxresdefault](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/9694450d-e406-441f-87be-8088937ed1d0)
+
+
+***
+
+*** 2024 March 30 - Twitter Space - Language: Turkish ***
+<br>
+https://twitter.com/BilalTekmil25/status/1774149472605376885
+<br>
+![GJyPTmcXgAAvbQZ](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/cc04746c-8603-4fa5-9406-f860db87db57)
+
+
+***
+
 *** 2024 March 23 - Twitter Space - Language: Turkish ***
 <br>
 https://twitter.com/BilalTekmil25/status/1771613961445638616
 <br>
 ![GJOQNlIXcAA8csa](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/65096ccd-ea9a-4efd-88a1-354c2e593956)
-
 
 ***
 
