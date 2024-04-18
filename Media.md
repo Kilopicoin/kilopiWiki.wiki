@@ -2,12 +2,27 @@ This page consists of almost all media links which the team of the project had b
 
 ***
 
+*** 2024 April 17 - Youtube Video - Language: English ***
+<br>
+https://youtu.be/5cZwhXhMugA?si=TXZdEyO6yNIwdisQ
+<br>
+![kilopi_burn_3_chain_web](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/e7b24cbf-13a6-4ebf-b8a0-7b7c3c77a5e6)
+
+***
+
+*** 2024 April 13 - Twitter Space - Language: Turkish ***
+<br>
+https://twitter.com/BilalTekmil25/status/1779223077311652314
+<br>
+![tttt](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/eb359616-1383-4275-aba5-4ab72e963368)
+
+***
+
 *** 2024 April 10 - Youtube Video - Language: English ***
 <br>
 https://youtu.be/jhW71ldmWrQ?si=GVTZzgqMvX-nSheI
 <br>
 ![DAO_burn_chain_eng](https://github.com/Kilopicoin/kilopiWiki/assets/134544650/40f33675-4fc7-4246-8550-7bccd2dacdf6)
-
 
 ***
 
