@@ -7,4 +7,4 @@ The chart above is representing the initial idea/plan of the Kilopi Project's to
 <br><br>
 Without changing the initial idea/plan of the project's token vesting at the top graph, Kilopi project is expanding on its 3rd and last Chain. Please see the details here;
 <br><br>
-[Medium Link of the Details](https://medium.com/@kilopi_lop/kilopi-announces-lop-token-expansion-to-solana-and-comprehensive-tokenomics-plan-4ed331256805)
+https://medium.com/@kilopi_lop/kilopi-announces-lop-token-expansion-to-solana-and-comprehensive-tokenomics-plan-4ed331256805
