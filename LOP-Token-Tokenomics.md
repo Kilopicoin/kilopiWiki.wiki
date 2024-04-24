@@ -1,5 +1,9 @@
-We log in to the website named Kilopi.net. There, we click on the Tokenomics link from the options listed under the Token heading and we make the model appear.
-
 ![Picture](https://github.com/Kilopicoin/kilopiWiki/assets/150335062/cd3d8965-c9d9-4b3a-be7c-3c69551f8abc)
 
-When you look at the graph above, everything seems clear. However, we are explaining the graph to you. We see that the LOP token is exactly 5 billion and its supply cannot be increased. We realize that the amount of circulation is instantaneously over 1 billion units and is constantly increasing. In this distribution, which will last until 2034, a dispersed nose system has also been created until 2034. These issued token amounts will not be unlocked before the specified time. Because the tokens are locked.
+The chart above is representing the initial idea/plan of the Kilopi Project's token vesting schedule. However, as you know, things may change in the duration of these years. So, we have put a rule to the project;
+- "Circulation percentages may be lower than the scheduled program but can not be higher. Burn percentages may be higher than the scheduled program but can not be lower. Locked percentages have been locked inside of the smart contracts and team does not have authority to move them without the permission of the community"
+
+!!! 2024 April Update !!!
+Without changing the initial idea/plan of the project's token vesting at the top graph, Kilopi project is expanding on its 3rd and last Chain. Please see the details here;
+https://medium.com/@kilopi_lop/kilopi-announces-lop-token-expansion-to-solana-and-comprehensive-tokenomics-plan-4ed331256805
+
