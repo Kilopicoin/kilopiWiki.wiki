@@ -14,88 +14,87 @@ Simplest Metadata Json File; <br>
   "description": "A simple token on Solana." <br>
 }
 
-Complex Metadata Json File;
-`{
-  "name": "My Awesome Token",
-  "symbol": "MAT",
-  "image": "https://arweave.net/your_image_hash",
-  "description": "This is a revolutionary token that will change the world!",
-  "seller_fee_basis_points": 500,  // Optional: Royalty fee for creators (in basis points)
-  "creators": [
-    {
-      "address": "YOUR_CREATOR_ADDRESS_1",
-      "share": 60,
-      "verified": true 
-    },
-    {
-      "address": "YOUR_CREATOR_ADDRESS_2",
-      "share": 40
-    }
-  ],
-  "attributes": [
-    {
-      "trait_type": "Category",
-      "value": "Utility"
-    },
-    {
-      "trait_type": "Network",
-      "value": "Solana"
-    }
-  ],
-  "collection": {
-    "name": "My Awesome Token Collection"
-  },
-  "properties": {
-    "files": [
-      {
-        "uri": "https://arweave.net/your_other_file_hash",
-        "type": "video/mp4"
-      }
-    ],
-    "category": "utility" 
-  },
-  "external_url": "https://example.com",
-  "data": { 
-    "custom_field_1": "some value",
-    "custom_field_2": 42
-  },
-  "edition": 1,
-  "background_color": "#ffffff", 
+Complex Metadata Json File; <br>
+{ <br>
+  "name": "My Awesome Token", <br>
+  "symbol": "MAT", <br>
+  "image": "https://arweave.net/your_image_hash", <br>
+  "description": "This is a revolutionary token that will change the world!", <br>
+  "seller_fee_basis_points": 500,  <br>
+  "creators": [ <br>
+    { <br>
+      "address": "YOUR_CREATOR_ADDRESS_1", <br>
+      "share": 60, <br>
+      "verified": true  <br>
+    }, <br>
+    { <br>
+      "address": "YOUR_CREATOR_ADDRESS_2", <br>
+      "share": 40 <br>
+    } <br>
+  ], <br>
+  "attributes": [ <br>
+    { <br>
+      "trait_type": "Category", <br>
+      "value": "Utility" <br>
+    }, <br>
+    { <br>
+      "trait_type": "Network", <br>
+      "value": "Solana" <br>
+    } <br>
+  ], <br>
+  "collection": { <br>
+    "name": "My Awesome Token Collection" <br>
+  }, <br>
+  "properties": { <br>
+    "files": [ <br>
+      { <br>
+        "uri": "https://arweave.net/your_other_file_hash", <br>
+        "type": "video/mp4" <br>
+      } <br>
+    ], <br>
+    "category": "utility" <br>
+  }, <br>
+  "external_url": "https://example.com", <br>
+  "data": {  <br>
+    "custom_field_1": "some value", <br>
+    "custom_field_2": 42 <br>
+  }, <br>
+  "edition": 1, <br> 
+  "background_color": "#ffffff", <br>
 
-  "website": "https://example.com",
-  "twitter": "https://twitter.com/mytoken",
-  "telegram": "https://t.me/mytokenofficial",
-  "discord": "https://discord.gg/mytoken",
-  "instagram": "https://www.instagram.com/mytoken",
-  "medium": "https://medium.com/@mytoken",
-  "reddit": "https://www.reddit.com/r/mytoken",
-  "github": "https://github.com/mytoken",
+  "website": "https://example.com", <br>
+  "twitter": "https://twitter.com/mytoken",<br>
+  "telegram": "https://t.me/mytokenofficial",<br>
+  "discord": "https://discord.gg/mytoken",<br>
+  "instagram": "https://www.instagram.com/mytoken",<br>
+  "medium": "https://medium.com/@mytoken",<br>
+  "reddit": "https://www.reddit.com/r/mytoken",<br>
+  "github": "https://github.com/mytoken",<br>
 
-  "coingecko": "https://www.coingecko.com/en/coins/my-token",
-  "coinmarketcap": "https://coinmarketcap.com/currencies/my-awesome-token/",
+  "coingecko": "https://www.coingecko.com/en/coins/my-token",<br>
+  "coinmarketcap": "https://coinmarketcap.com/currencies/my-awesome-token/",<br>
 
-  "team": [
-    {
-      "name": "John Doe",
-      "title": "CEO",
-      "bio": "Bio of John Doe",
-      "url": "https://example.com/team/john-doe",
-      "social": {  // Optional: Social media links for team member
-        "twitter": "https://twitter.com/johndoe"
-      }
-    },
-    {
-      "name": "Jane Smith",
-      "title": "CTO",
-      "bio": "Bio of Jane Smith",
-      "linkedin": "https://www.linkedin.com/in/janesmith"
-    }
-  ],
+  "team": [<br>
+    {<br>
+      "name": "John Doe",<br>
+      "title": "CEO",<br>
+      "bio": "Bio of John Doe",<br>
+      "url": "https://example.com/team/john-doe",<br>
+      "social": {  <br>
+        "twitter": "https://twitter.com/johndoe" <br>
+      }<br>
+    },<br>
+    {<br>
+      "name": "Jane Smith",<br>
+      "title": "CTO",<br>
+      "bio": "Bio of Jane Smith",<br>
+      "linkedin": "https://www.linkedin.com/in/janesmith"<br>
+    }<br>
+  ],<br>
 
-  "privacy_policy": "https://example.com/privacy",
-  "terms_of_service": "https://example.com/terms"
+  "privacy_policy": "https://example.com/privacy",<br>
+  "terms_of_service": "https://example.com/terms"<br>
 }
-`
 
 2. Uploading it to a proper https address where the Metadata Json file can live forever.
 
