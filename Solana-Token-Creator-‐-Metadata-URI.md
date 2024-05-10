@@ -7,14 +7,17 @@ There are 2 main steps to handle the Metadata URI step;
 There are 2 examples below. One of them is the simplest Metadata Json file and the other one is one of the most complex json files. The fields in the simple one is a must to fill. Json file can not contain less fields than this simple one. Adding more fields and making it complex is an option for the token creator. Please make your decision for the content of the Metadata Json file, create it on your desktop and be ready to upload it. ( myMetaData.json )
 
 Simplest Metadata Json File; <br>
+///////// STARTS HERE <br>
 { <br>
   "name": "My Token", <br>
   "symbol": "MT", <br>
   "image": "https://arweave.net/your_image_hash", <br>
   "description": "A simple token on Solana." <br>
 }
+///////// ENDS HERE <br>
 
 Complex Metadata Json File; <br>
+///////// STARTS HERE <br>
 { <br>
   "name": "My Awesome Token", <br>
   "symbol": "MAT", <br>
@@ -94,7 +97,8 @@ Complex Metadata Json File; <br>
 
   "privacy_policy": "https://example.com/privacy",<br>
   "terms_of_service": "https://example.com/terms"<br>
-}
+}<br>
+///////// ENDS HERE <br>
 
 2. Uploading it to a proper https address where the Metadata Json file can live forever.
 
