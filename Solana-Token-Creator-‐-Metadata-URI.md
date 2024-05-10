@@ -6,7 +6,7 @@ There are 2 main steps to handle the Metadata URI step;
 
 There are 2 examples below. One of them is the simplest Metadata Json file and the other one is one of the most complex json files. The fields in the simple one is a must to fill. Json file can not contain less fields than this simple one. Adding more fields and making it complex is an option for the token creator. Please make your decision for the content of the Metadata Json file, create it on your desktop and be ready to upload it. ( myMetaData.json )
 
-Simplest Metadata Json File;
+Simplest Metadata Json File; <br>
 `{
   "name": "My Token",
   "symbol": "MT",
