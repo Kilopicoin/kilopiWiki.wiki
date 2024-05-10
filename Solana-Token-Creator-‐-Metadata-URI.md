@@ -13,7 +13,7 @@ Simplest Metadata Json File; <br>
   "symbol": "MT", <br>
   "image": "https://arweave.net/your_image_hash", <br>
   "description": "A simple token on Solana." <br>
-}
+} <br>
 ///////// ENDS HERE <br>
 
 Complex Metadata Json File; <br>
