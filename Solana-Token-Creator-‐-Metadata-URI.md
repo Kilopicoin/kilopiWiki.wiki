@@ -88,7 +88,7 @@ Complex Metadata Json File; <br>
   "coinmarketcap": "https://coinmarketcap.com/currencies/my-awesome-token/",<br>
 
   "coingecko_id": "your-coingecko-id",<br>
-  "coinmarketcap_id": "your-coinmarketcap-id"<br>
+  "coinmarketcap_id": "your-coinmarketcap-id",<br>
 
   "team": [<br>
     {<br>
