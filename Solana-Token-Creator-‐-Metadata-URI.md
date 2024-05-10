@@ -25,14 +25,14 @@ Complex Metadata Json File;
     {
       "address": "YOUR_CREATOR_ADDRESS_1",
       "share": 60,
-      "verified": true  // Optional: Set to true if creator is verified
+      "verified": true 
     },
     {
       "address": "YOUR_CREATOR_ADDRESS_2",
       "share": 40
     }
   ],
-  "attributes": [  // Optional: Custom attributes for the token
+  "attributes": [
     {
       "trait_type": "Category",
       "value": "Utility"
@@ -42,27 +42,26 @@ Complex Metadata Json File;
       "value": "Solana"
     }
   ],
-  "collection": {  // Optional: Information about the collection the token belongs to
+  "collection": {
     "name": "My Awesome Token Collection"
   },
-  "properties": {  // Optional: Additional token properties
-    "files": [  // Optional: Array of additional files associated with the token
+  "properties": {
+    "files": [
       {
         "uri": "https://arweave.net/your_other_file_hash",
         "type": "video/mp4"
       }
     ],
-    "category": "utility"  // Optional: Additional category for the token
+    "category": "utility" 
   },
-  "external_url": "https://example.com",  // Optional: Redirect URL when clicked on the token
-  "data": {  // Optional: Arbitrary data specific to your token
+  "external_url": "https://example.com",
+  "data": { 
     "custom_field_1": "some value",
     "custom_field_2": 42
   },
-  "edition": 1,  // Optional: Edition number for the token (applicable for NFTs)
-  "background_color": "#ffffff",  // Optional: Background color for the token display
+  "edition": 1,
+  "background_color": "#ffffff", 
 
-  // Social media links
   "website": "https://example.com",
   "twitter": "https://twitter.com/mytoken",
   "telegram": "https://t.me/mytokenofficial",
@@ -72,17 +71,15 @@ Complex Metadata Json File;
   "reddit": "https://www.reddit.com/r/mytoken",
   "github": "https://github.com/mytoken",
 
-  // Exchange links (optional)
   "coingecko": "https://www.coingecko.com/en/coins/my-token",
   "coinmarketcap": "https://coinmarketcap.com/currencies/my-awesome-token/",
 
-  // Team information (optional)
   "team": [
     {
       "name": "John Doe",
       "title": "CEO",
       "bio": "Bio of John Doe",
-      "url": "https://example.com/team/john-doe",  // Optional: Link to team member profile
+      "url": "https://example.com/team/john-doe",
       "social": {  // Optional: Social media links for team member
         "twitter": "https://twitter.com/johndoe"
       }
@@ -95,7 +92,6 @@ Complex Metadata Json File;
     }
   ],
 
-  // Legal links (optional)
   "privacy_policy": "https://example.com/privacy",
   "terms_of_service": "https://example.com/terms"
 }
