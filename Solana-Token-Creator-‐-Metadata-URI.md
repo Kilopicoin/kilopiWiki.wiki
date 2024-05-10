@@ -4,7 +4,17 @@ There are 2 main steps to handle the Metadata URI step;
 
 1- Preparing the Metadata Json file.
 
-There are 2 examples below. One of them is the simplest Metadata Json file and the other one is one of the most complex json files. The fields in the simple one is a must to fill. Json file can not contain less fields than this simple one. Adding more fields and making it complex is an option for the token creator. Please make your decision for the content of the Metadata Json file, create it on your desktop and be ready to upload it. ( myMetaData.json )
+There are 2 examples below. One of them is the simplest Metadata Json file and the other one is one of the most complex json files. The fields in the simple one is a must to fill. Json file can not contain less fields than this simple one. Adding more fields and making it complex is an option for the token creator. Please make your decision for the content of the Metadata Json file, create it on your desktop and be ready to upload it. ( myMetaData.json )<br>
+
+P.S: <br>
+To prepare the Metadata json file, you need a proper link to your token's logo. Please try to choose and option that can keep your logo nearly forever. <br>
+Here are some optionsto upload your logo to; <br>
+- Centralized Storage Providers like Google, Amazon, Microsoft etc.
+- Decentralized Storage Providers like IPFS, Arweave etc.
+- Your own servers.
+
+Please do not forget that the link should forward to image file directly like in this example;
+https://storage.googleapis.com/token-metadata/JitoSOL-256.png
 
 Simplest Metadata Json File; <br>
 ///////// STARTS HERE <br>
@@ -100,13 +110,13 @@ Complex Metadata Json File; <br>
 }<br>
 ///////// ENDS HERE <br>
 
-2. Uploading it to a proper https address where the Metadata Json file can live forever.
+2. Uploading it to a proper https address where the Metadata Json file can live forever.<br>
 
-You can upload the json file wherever you prefer. Please try to choose and option that can keep the file nearly forever.
-Here are some options;
-- Centralized Storage Providers like Google, Amazon, Microsoft etc.
-- Decentralized Storage Providers like IPFS, Arweave etc.
-- Your own servers.
+You can upload the json file wherever you prefer. Please try to choose and option that can keep the file nearly forever.<br>
+Here are some options;<br>
+- Centralized Storage Providers like Google, Amazon, Microsoft etc.<br>
+- Decentralized Storage Providers like IPFS, Arweave etc.<br>
+- Your own servers.<br>
 
-Please do not forget that the link should forward to json file directly like in this example;
+Please do not forget that the link should forward to json file directly like in this example;<br>
 https://storage.googleapis.com/token-metadata/JitoSOL.json
