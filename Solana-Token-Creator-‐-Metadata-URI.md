@@ -14,7 +14,7 @@ Here are some optionsto upload your logo to; <br>
 - Your own servers.
 
 Please do not forget that the link should forward to image file directly like in this example;
-https://storage.googleapis.com/token-metadata/JitoSOL-256.png
+https://arweave.net/8UX6tPYHxOJPKtlnUvnDK9ziUSw2iyHUhNNG4DnNenU
 
 Simplest Metadata Json File; <br>
 ///////// STARTS HERE <br>
@@ -125,4 +125,4 @@ Here are some options;<br>
 - Your own servers.<br>
 
 Please do not forget that the link should forward to json file directly like in this example;<br>
-https://storage.googleapis.com/token-metadata/JitoSOL.json
+https://x472iy5hlllrmsgww2loesdm7wrixgk6rxtpqtrvhztd4gqh2nta.arweave.net/vz-kY6da1xZI1raW4khs_aKLmV6N5vhONT5mPhoH02Y
