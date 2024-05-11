@@ -1,4 +1,4 @@
-Metadata URI field requires a correct https:// link to the Metadata of the token. The link should point directly to a json file that contains the metadata information properly. Here is an example : https://storage.googleapis.com/token-metadata/JitoSOL.json
+Metadata URI field requires a correct https:// link to the Metadata of the token. The link should point directly to a json file that contains the metadata information properly. Here is an example : https://x472iy5hlllrmsgww2loesdm7wrixgk6rxtpqtrvhztd4gqh2nta.arweave.net/vz-kY6da1xZI1raW4khs_aKLmV6N5vhONT5mPhoH02Y
 
 There are 2 main steps to handle the Metadata URI step;
 
