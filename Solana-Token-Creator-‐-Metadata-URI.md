@@ -90,6 +90,9 @@ Complex Metadata Json File; <br>
   "coingecko_id": "your-coingecko-id",<br>
   "coinmarketcap_id": "your-coinmarketcap-id",<br>
 
+  "coingeckoId": "your-coingecko-id",<br>
+  "coinmarketcapId": "your-coinmarketcap-id",<br>
+
   "team": [<br>
     {<br>
       "name": "John Doe",<br>
